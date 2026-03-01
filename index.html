@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Advanced Student Result Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Student Result Dashboard</h1>
+
+    <div class="form-section">
+        <input type="text" id="name" placeholder="Student Name">
+        <input type="number" id="m1" placeholder="Subject 1">
+        <input type="number" id="m2" placeholder="Subject 2">
+        <input type="number" id="m3" placeholder="Subject 3">
+        <button onclick="addStudent()">Add Student</button>
+    </div>
+
+    <div class="search-section">
+        <input type="text" id="search" placeholder="Search by Name" onkeyup="searchStudent()">
+    </div>
+
+    <div class="stats">
+        <p>Total Students: <span id="totalCount">0</span></p>
+        <p>Pass: <span id="passCount">0</span></p>
+        <p>Fail: <span id="failCount">0</span></p>
+    </div>
+
+    <table id="studentTable">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Total</th>
+                <th>Average</th>
+                <th>Grade</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
